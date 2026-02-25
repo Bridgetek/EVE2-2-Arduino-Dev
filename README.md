@@ -4,7 +4,7 @@
 
 This library is to provide an API to control the Bridgetek BT880 BT881 BT882 and BT883 devices. It implements EVE API 2_2.
 
-The class name of the library is "Bridgetek_EVE2_2".
+The class name of the library is "Bridgetek_EVE2_2". This is version 1.1.2 of the Arduino Library.
 
 The library provides an Arduino IDE interface to the EVE embedded development library [EVE-MCU-Dev](https://github.com/Bridgetek/Eve-MCU-Dev).
 It is programmed in the same way with minor changes and ensures that code is easily transferrable.
@@ -271,7 +271,6 @@ void CMD_TRANSLATE(int32_t tx,  int32_t ty)
 void CMD_VIDEOFRAME(uint32_t dst,  uint32_t ptr)
 void CMD_VIDEOSTART(void)
 
-
 void ALPHA_FUNC(uint8_t func,  uint8_t ref)
 void BEGIN(uint8_t prim)
 void BITMAP_HANDLE(uint8_t handle)
@@ -306,7 +305,6 @@ void Init(void)
 void JUMP(uint16_t dest)
 void LINE_WIDTH(uint16_t width)
 void MACRO(uint8_t m)
-void NOP(void)
 void PALETTE_SOURCE(uint32_t addr)
 void POINT_SIZE(uint16_t size)
 void RESTORE_CONTEXT(void)
@@ -324,6 +322,7 @@ void VERTEX2II(uint16_t x,  uint16_t y,  uint8_t handle, uint8_t cell)
 void VERTEX_FORMAT(uint8_t frac)
 void VERTEX_TRANSLATE_X(uint32_t x)
 void VERTEX_TRANSLATE_Y(uint32_t y)
+
 ```
 
 ### Library Public Variables
@@ -371,7 +370,6 @@ Therefore, taking `eve` as the name of the library class in a sketch, calling th
 ADC_DIFFERENTIAL
 ADC_SINGLE_ENDED
 ADPCM_SAMPLES
-API
 BEGIN_BITMAPS
 BEGIN_EDGE_STRIP_A
 BEGIN_EDGE_STRIP_B
@@ -445,7 +443,6 @@ RAM_CMD_SIZE
 RAM_DL
 RAM_DL_SIZE
 RAM_G
-RAM_G_SIZE
 RAM_REG
 RAM_ROMSUB
 ROMFONT_FORMATS
@@ -477,6 +474,8 @@ ULAW_SAMPLES
 VOL_ZERO
 WRAP_BORDER
 WRAP_REPEAT
+
+API
 
 REG_BIST_EN
 REG_BUSYBITS
@@ -627,9 +626,13 @@ void loop() {
 The examples in this library can be used to make a new Arduino IDE sketch.
 Complete example sketches added by this library can be found in "File -> Examples -> Bridgetek BT880 BT881 BT882 and BT883".
 
-The `simple_EVE2_2` example is an ideal sketch to start with as it shows many
+Available examples are:
+
+The [`simple_EVE2_2` example](examples/simple_EVE2_2) is an ideal sketch to start with as it shows many
 aspects of writing a sketch for Arduino. It provides exactly the same display, functions
 and result as the `simple` example in [EVE-MCU-Dev](https://github.com/Bridgetek/Eve-MCU-Dev) API.
+
+The [`gyminterval_EVE2_2` example](examples/gyminterval_EVE2_2) is a more complex example that animates countdown timers.
 
 ## Module Connections
 
